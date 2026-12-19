@@ -1,0 +1,24 @@
+This folder includes:
+
+1. CircuitPython .py Codes for the Elite-Pi controller... KMK firmware.
+
+2. Binary .hex codes for the Elite-C controller... QMK firmware.
+
+3. The .json configuration files for creating QMK drivers at https://kbfirmware.com
+
+Two KMK-based keyboards connected to a PC presents the user with two CIRCUITPY drives.
+It is less confusing to install KMK firmware using QMK-based keyboard.
+
+4. Codes for ISO keyboards and the ISO driver writing fixture... KMK and QMK firmware.
+
+    A. The driver makes the 48th character key functional for ISO keyboard drivers
+
+    B: The driver keeps the numbers-row Qwerty compatable (best practice).
+
+The Dvorak scheme swaps two pairs of character keys between the numbers-row and top-alpha row:
+    A. When creating ISO compatable keyboard drivers that keycode reassignment carries over.
+    B. The best practice for creating Dvorak 2026 Other-Than-English drivers is:
+       Do not change the numbers-row!
+
+Ronald Earl Walker
+
