@@ -1,5 +1,5 @@
 # writerz-with-an-attitude
-Human-factored Post-Mechanical writing instruments designed for and approved by 'Writerz With an Attitude'.
+Human-factored Post-Mechanical writing instruments designed for and approved by 'Writerz With An Attitude'.
 
 <img src="Images/Maximus26.jpg" width="500" />
 
