@@ -54,6 +54,8 @@ sizes, colors, and legends is wonderful. Love the new Penguin Slide Belly (PBS) 
 
 The French, Spanish, and Brazilian keyboards were built in late August 2026.
 
+<img src="Images/OTE-Trio-Dvorak-2026.webp" width="370" />
+
 3D printer problems:
 
 The first Maximus case would not sit flat on a desktop. After a month of struggle to solve the problem, I reluctantly concluded that:
