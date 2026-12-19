@@ -1,9 +1,9 @@
 # writerz-with-an-attitude
 Human-factored Post-Mechanical writing instruments designed for and approved by 'Writerz With An Attitude'.
 
-<img src="Images/Maximus26.jpg" width="500" />
+<img src="Images/Maximus-Prusa.webp" width="500" />
 
-<img src="Images/Comp26.jpg" width="370" />
+<img src="Images/Two-Hand-Compact.webp" width="370" />
 
 Why are nascent writers, born in the third decade of the 21st century, being shackled to a 152-year-old 19th-Century mechanical typewriter interface?
 
