@@ -52,7 +52,7 @@ austere sets I have created. I have designed and purchased nine keycaps sets fro
 YUZU custom keycaps will make any die-sub keycap set that your heart desires. Common sizes still have to be sustituted. Being able to choose keycap 
 sizes, colors, and legends is wonderful. Love the new Penguin Slide Belly (PBS) profile keycaps. Great price and quality.
 
-The French, Spanish, and Brazilian keyboards were built in late August 2026.
+The Spanish, French, and Brazilian keyboards were built in late August 2026.
 
 <img src="Images/OTE-Trio-Dvorak-2026.webp" width="370" />
 
