@@ -1,0 +1,19 @@
+This folder includes:
+
+1. CircuitPython .py Codes for the Elite-Pi controller... KMK firmware.
+
+2. Codes for ISO keyboards and the ISO driver writing fixture... KMK
+
+    A. The driver makes the 48th character key functional for ISO keyboard drivers
+
+    B: The driver keeps the numbers-row Qwerty compatable (best practice).
+
+The Dvorak scheme swaps the keys "[ and ]" with "- and =" is the numbers-row and top-alpha row:
+
+    A. When creating ISO compatable keyboard drivers that keycode reassignment carries over.
+
+    B. The best practice for creating Dvorak 2026 Other-Than-English drivers is:
+       Do not change the numbers-row!
+
+
+Ronald Earl Walker
