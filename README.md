@@ -17,7 +17,7 @@ I designed the 'Dvorak 2026' to place the keys where the fingers of my two hands
 I contend that the Post-Mechanical variants establish a 'Nuevo Teclado Universal' standard. These human-factored designs will fit in currently produced
 laptop PC cases. The forty-eight character keys make the keyboards ISO compliant, compatible with European languages.
 
-<img src="Images/NoteBk6U.jpg" width="440" />
+<img src="Images/Laptop-16U-footprint.webp" width="440" />
 
 I have created ISO compliant firmware, and designed Windows drivers for six European languages, so far. Work on Lixux keyd configurations will
 begin. Apple drivers are not my wheelhouse. Collaboration from those who can write Apple drivers is expected.
@@ -28,9 +28,9 @@ schemes for the typewriter that enabled disabled veterans to type comfortably.
 My new compact single-hand keyboard designs have a few notable tweaks, but do not stray far from the original designs. Both variants now share 
 the same letter scheme. The left-hand and right-hand keyboards are mirror images of each other.
 
-<img src="Images/LftCmp26.jpg" width="370" />
+<img src="Images/Left-Hand.webp" width="370" />
 
-<img src="Images/RgtCmp26.jpg" width="370" />
+<img src="Images/Right-Hand.webp" width="370" />
 
 Quality of key switches:
 
