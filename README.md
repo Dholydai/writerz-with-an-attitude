@@ -67,7 +67,7 @@ The first Maximus case would not sit flat on a desktop. After a month of struggl
 My Prusa MK3.5 has a new companion... a Prusa MK4S. The new printer makes parts that match-up perfectly with the MK 3.5 parts. Print times for a case
 bottom section changed dramatically: from 3hs 15 mins to 1 hr 45 mins. I am now a committed Prusa fanatic.
 
-Link to my repo of custom KiCad libraries: [MX Switch Custom](https://github.com/Dholydai/mx-switch-custom)
+Link to my repository of custom KiCad libraries: [MX Switch Custom](https://github.com/Dholydai/mx-switch-custom)
 
 Ronald Earl Walker - Inventor of the Post-Mechanical Keyboard
    
