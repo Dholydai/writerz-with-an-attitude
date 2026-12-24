@@ -1,0 +1,17 @@
+20 December 2026:
+
+CircuitPython Version 11.0.0 does not work with the Dvorak 2026 keyboards.
+
+KMK is no longer actively maintained and on limited life support.
+
+When the software of one my personal Dvorak 2026 keyboards was upgraded to the latest release of CircuitPython the keyboard failed to work. After reinstalling KMK it still did not work.
+
+It has been determined that the 10.3.2 release is the last version that does work.
+
+My GitHub repository "writerz-with-an-attitude" now includes copies of 10.3.2
+My five PCBWay+ shared projects now include copies of 10.3.2
+My website "quixotickeyboards.org" now includes copies of 10.3.2
+
+
+Ronald Earl Walker - Running out of days remaining in 2026
+
