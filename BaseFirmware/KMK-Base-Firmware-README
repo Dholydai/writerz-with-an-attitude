@@ -1,0 +1,19 @@
+24 December 2026:
+
+KMK is no longer actively maintained and on limited life support.
+
+I am grateful to KMK project contributers. My keybords needed lock status LEDs, KMK provided.
+
+Installing KMK on a CircuitPython keyboard is a simple drag-n-drop file operation.
+
+This folder contains a boot.py file and the KMK firmware folder needed.
+
+The custom configuration code.py file is provided elsewhere.
+
+My GitHub repository "writerz-with-an-attitude" now includes this KMK-base-firmware
+My five PCBWay+ shared projects now includes this KMK-base-firmware
+My website "quixotickeyboards.org" now includes this KMK-base-firmware
+
+
+Ronald Earl Walker - Running out of days remaining in 2026
+
